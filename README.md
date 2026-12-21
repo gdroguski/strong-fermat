@@ -1,10 +1,16 @@
-# The Strong Fermat equation via cyclic heights and two Jacobians
+# The Strong Fermat Equation via Cyclic Heights and Two Jacobians
 
-**Grzegorz Roguski** · [ORCID](https://orcid.org/0009-0005-8544-3373) · [Paper](paper/strong_fermat.pdf) · [TeX](paper/strong_fermat.tex) · [Zenodo concept DOI](https://doi.org/10.5281/zenodo.25251517)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25251517-007ec6)](https://doi.org/10.5281/zenodo.25251517) [![ORCID](https://img.shields.io/badge/ORCID-0009--0005--8544--3373-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0005-8544-3373) [![Palomar Verification](https://img.shields.io/badge/Palomar_Verification-con--ron_%2B_nanoda_%2B_Comparator_passed-2ea44f)](https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/50711145656)
+
+**Author:** Grzegorz Roguski ([ORCID `0009-0005-8544-3373`](https://orcid.org/0009-0005-8544-3373) · `g.d.roguski@gmail.com`)\
+**Paper:** [`paper/strong_fermat.pdf`](paper/strong_fermat.pdf) ([LaTeX source](paper/strong_fermat.tex)) · [Release v2.0.0](https://github.com/gdroguski/strong-fermat/releases/tag/v2.0.0) · [Zenodo archive](https://doi.org/10.5281/zenodo.25466239)\
+**Lean 4 Formalizations:** [`lean-complete/`](lean-complete/) (`Mathlib` `v4.35.0` · **all primes $p > 3$** · [dual-kernel + `Comparator` run](https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/50711145656) · [repo CI run](https://github.com/gdroguski/strong-fermat/actions/runs/50692677853)) · [`lean-standalone/`](lean-standalone/) ([earlier Palomar Registry entry `PALOMAR-2026-12-19-000162`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000162&version=1)) · [`verification/`](verification/) (Python checks)
+
+---
+
+## Overview
 
 **Version 2.0.0 includes a Lean proof for every prime $p>3$.** The [two formal statements](lean-complete/Challenge.lean) cover the homogeneous polynomial and the original cyclotomic ideal problem. Both are proved in [AllPrimes.lean](lean-complete/AllPrimes.lean). Neither takes a height inequality, a geometric result or a small-prime exclusion as a separate hypothesis.
-
-## The result
 
 Let $p>3$ be prime, let $u,v$ be coprime signed integers, let $z$ be an integer and let $e$ be any nonnegative integer. If
 
