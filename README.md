@@ -1,10 +1,10 @@
 # The Strong Fermat Equation via Cyclic Heights and Two Jacobians
 
-[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25251517-007ec6)](https://doi.org/10.5281/zenodo.25251517) [![ORCID](https://img.shields.io/badge/ORCID-0009--0005--8544--3373-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0005-8544-3373) [![Palomar Verification](https://img.shields.io/badge/Palomar_Verification-con--ron_%2B_nanoda_%2B_Comparator_passed-2ea44f)](https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/50711145656)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25251517-007ec6)](https://doi.org/10.5281/zenodo.25251517) [![ORCID](https://img.shields.io/badge/ORCID-0009--0005--8544--3373-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0005-8544-3373) [![Palomar Registry](https://data.palomar-registry.org/badges/PALOMAR-2026-12-21-000053.svg)](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-21-000053&version=1)
 
 **Author:** Grzegorz Roguski ([ORCID `0009-0005-8544-3373`](https://orcid.org/0009-0005-8544-3373) · `g.d.roguski@gmail.com`)\
-**Paper:** [`paper/strong_fermat.pdf`](paper/strong_fermat.pdf) ([LaTeX source](paper/strong_fermat.tex)) · [Release v2.0.0](https://github.com/gdroguski/strong-fermat/releases/tag/v2.0.0) · [Zenodo archive](https://doi.org/10.5281/zenodo.25466239)\
-**Lean 4 Formalizations:** [`lean-complete/`](lean-complete/) (`Mathlib` `v4.35.0` · **all primes $p > 3$** · [dual-kernel + `Comparator` run](https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/50711145656) · [repo CI run](https://github.com/gdroguski/strong-fermat/actions/runs/50692677853)) · [`lean-standalone/`](lean-standalone/) ([earlier Palomar Registry entry `PALOMAR-2026-12-19-000162`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000162&version=1)) · [`verification/`](verification/) (Python checks)
+**Paper:** [`paper/strong_fermat.pdf`](paper/strong_fermat.pdf) ([LaTeX source](paper/strong_fermat.tex)) · [Release v2.0.0](https://github.com/gdroguski/strong-fermat/releases/tag/v2.0.0) · [Zenodo PDF edition](https://doi.org/10.5281/zenodo.25479200)\
+**Lean 4 proof** · [All primes $p > 3$](lean-complete/) · [Palomar Registry](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-21-000053&version=1) · [Verification report](https://github.com/gdroguski/strong-fermat/releases/download/v2.0.0/verification-v2.0.0.txt)
 
 ---
 
@@ -53,6 +53,10 @@ $$
 
 Corollary 3.1 gives the sharper loss $1.14$ under the paper's cited interval inequality. The proof of the classification in Lean needs only the bound with $3.4332$.
 
+## Verification of the complete proof
+
+[Palomar entry PALOMAR-2026-12-21-000053](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-21-000053&version=1) records both the polynomial classification and the cyclotomic ideal implication at [commit `bf35934`](https://github.com/gdroguski/strong-fermat/tree/bf35934730311cd8d5367529856009d4c2e6b82d). In the [verification run](https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/50711145656), Comparator checked the two statements against their proofs. Lean, `con-ron` and `nanoda` accepted the solution. See also the [repository preflight](https://github.com/gdroguski/strong-fermat/actions/runs/50692677853).
+
 ## Reproduce the result
 
 Use [Elan](https://github.com/leanprover/elan), Python 3.10 or later and Git.
@@ -73,6 +77,6 @@ For an overview start with [the proof guide](lean-complete/README.md), [the theo
 
 ## Citation and provenance
 
-Please specify the [release](https://github.com/gdroguski/strong-fermat/releases/tag/v2.0.0) or exact commit. The [concept DOI](https://doi.org/10.5281/zenodo.25251517) groups the versions. The [v1.0.1 archive](https://doi.org/10.5281/zenodo.25251711) preserves the earlier conditional development.
+For v2.0.0, cite the [Zenodo PDF edition](https://doi.org/10.5281/zenodo.25479200) or the [original source archive](https://doi.org/10.5281/zenodo.25466239). The [concept DOI](https://doi.org/10.5281/zenodo.25251517) resolves to the latest version. The [v1.0.1 archive](https://doi.org/10.5281/zenodo.25251711) preserves the earlier conditional development.
 
 The project is licensed under [Apache 2.0](LICENSE). The [upstream license](lean-complete/inputs/upstream/LICENSE), [source provenance](lean-complete/provenance.py) and [compatibility changes](lean-complete/compatibility.patch) accompany the OpenAI source modules. Grzegorz Roguski directed the project. OpenAI Codex and Google Gemini contributed substantially to mathematical exploration, writing and review. Codex developed the alternative small-prime proofs and additional formalization. See [formalization.yaml](lean-complete/formalization.yaml) for details. Independent specialist review is welcome.
